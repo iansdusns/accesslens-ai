@@ -1,0 +1,6 @@
+{
+  "name": "AccessLens AI",
+  "description": "Web accessibility & empathy simulator — see, hear, and auto-fix WCAG barriers with AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
