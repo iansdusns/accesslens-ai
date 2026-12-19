@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+AccessLens AI — Web Accessibility & Empathy Simulator
 
-# Run and deploy your AI Studio app
+An AI-powered web accessibility auditor that goes beyond dry developer checklists by letting users see, hear, and auto-fix WCAG barriers in one click.
 
-This contains everything you need to run your app locally.
+Live Demo
 
-View your app in AI Studio: https://ai.studio/apps/ca9e7c28-0f04-478e-947b-79481a889d9a
+• Web App: [vercel.app](https://accesslens-pink.vercel.app/)
+• Source Code: github.com
 
-## Run Locally
+Key Features
 
-**Prerequisites:**  Node.js
+• Live Empathy Vision Simulator: Toggle real-time optical filters across an interactive UI preview—including Standard Vision, Deuteranopia (Red-Green Color Blindness), Cataracts / Low-Contrast Blur, and Dyslexia-Friendly Reading Mode.
+• Audio Screen-Reader Testing: Uses browser speech synthesis (window.speechSynthesis) to read aloud what a blind user actually hears before vs. after AI fixes.
+• WCAG Accessibility Score & 1-Click AI Fixer: Flags screen-reader barriers, contrast failures, and cognitive complexity, generating copyable ARIA/HTML fixes and dynamically boosting the accessibility score in real time.
 
+Tech Stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+• Frontend: React, TypeScript, Tailwind CSS, Vite, Lucide Icons
+• AI & Audio: Google Gemini API, Web Speech API (speechSynthesis)
+• Deployment: Vercel
+
+Running Locally
+
+1. Clone the repository:bash
+git clone https://github.com
+cd accesslens-ai
+Use code with caution.
+2. Install dependencies and start the dev server:bash
+npm install --legacy-peer-deps
+npm run dev
+Use code with caution.
